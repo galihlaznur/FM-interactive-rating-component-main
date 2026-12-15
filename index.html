@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer>F</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <title>Frontend Mentor | Interactive rating component</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="card card1">
+      <div class="img-wrapper">
+        <img src="./images/icon-star.svg" alt="Rating Icon">
+      </div>
+      <h1 class="title">
+        How did we do?
+      </h1>
+      <p class="description">
+        Please let us know how we did with your support request. All feedback is appreciated to help us improve our
+        offering!
+      </p>
+
+      <form action="#" class="form" novalidate>
+        <fieldset class="ratings">
+          <legend class="sr-only">Select a rating from 1 to 5</legend>
+
+          <label for="rating-1" class="rating-wrapper">
+            <input type="radio" name="rating" id="rating-1" value="1">
+            <span>1</span>
+          </label>
+          <label for="rating-2" class="rating-wrapper">
+            <input type="radio" name="rating" id="rating-2" value="2">
+            <span>2</span>
+          </label>
+          <label for="rating-3" class="rating-wrapper">
+            <input type="radio" name="rating" id="rating-3" value="3">
+            <span>3</span>
+          </label>
+          <label for="rating-4" class="rating-wrapper">
+            <input type="radio" name="rating" id="rating-4" value="4">
+            <span>4</span>
+          </label>
+          <label for="rating-5" class="rating-wrapper">
+            <input type="radio" name="rating" id="rating-5" value="5">
+            <span>5</span>
+          </label>
+        </fieldset>
+
+        <button type="submit" class="button">Submit</button>
+      </form>
+
+    </div>
+    <div class="card card2 hidden">
+      <div class="img-thankyou-wrapper">
+        <img src="./images/illustration-thank-you.svg" alt="Thank You!">
+        <p class="rating-information">You selected <span class="selected-rating"></span> out of 5</p>
+      </div>
+
+      <h1 class="title">Thank you!</h1>
+      <p class="description">We appreciate you taking the time to give a rating. If you ever need more support, don’t
+        hesitate to get in touch!</p>
+    </div>
+  </div>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="https://github.com/galihlaznur">galihlaznur</a>.
+  </footer>
+</body>
+
+</html>
